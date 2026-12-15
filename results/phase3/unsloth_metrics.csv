@@ -1,0 +1,2 @@
+trainable_parameters,training_steps,training_seconds,peak_gpu0_GiB,adapter_folder_MiB,best_validation_loss,best_checkpoint
+18087936,51,215.82,6.34,69.04,0.35480281710624695,/kaggle/working/unsloth_run/checkpoint-51

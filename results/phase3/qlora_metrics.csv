@@ -1,0 +1,2 @@
+trainable_parameters,training_steps,training_seconds,peak_gpu0_GiB,adapter_folder_MiB,best_validation_loss,best_checkpoint
+18087936,51,433.33,1.98,69.04,0.35409247875213623,/kaggle/working/qlora_run/checkpoint-51

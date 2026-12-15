@@ -1,0 +1,4 @@
+run,trainable_parameters,steps,training_seconds,estimated_static_memory_GiB,peak_gpu_memory_GiB,adapter_MiB,best_validation_loss
+LoRA 16-bit,18087936,51,423.81,3.46,4.14,69.04,0.3761
+QLoRA 4-bit,18087936,51,433.33,1.3,1.98,69.04,0.3541
+QLoRA with Unsloth,18087936,51,215.82,1.23,6.34,69.04,0.3548

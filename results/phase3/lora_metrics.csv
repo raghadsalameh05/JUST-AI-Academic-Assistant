@@ -1,0 +1,2 @@
+trainable_parameters,training_steps,training_seconds,peak_gpu0_GiB,adapter_folder_MiB,best_validation_loss,best_checkpoint
+18087936,51,423.81,4.14,69.04,0.37612485885620117,/kaggle/working/lora_run/checkpoint-51

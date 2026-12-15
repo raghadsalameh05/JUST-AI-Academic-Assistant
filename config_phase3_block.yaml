@@ -1,0 +1,42 @@
+# Phase 3 settings. (Append this block to the existing Phase 2 config.yaml.)
+phase3:
+  model_name: HuggingFaceTB/SmolLM2-1.7B-Instruct
+  seed: 42
+  max_length: 512
+  max_new_tokens: 100
+
+  data:
+    sft_pairs: data/sft_pairs.jsonl
+    test_questions: tests/test_questions.csv
+
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules: all-linear            # used by train_lora.py
+    unsloth_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+  training:
+    epochs: 3
+    per_device_batch_size: 2
+    grad_accum_steps: 8                   # effective batch size 16
+    learning_rate: 2.0e-4
+    warmup_steps: 6
+    optim: adamw_torch
+    eval_steps: 25
+    save_steps: 25
+    logging_steps: 5
+
+  runs:
+    lora:
+      loading: fp16
+      output_dir: outputs/lora_best
+      hf_repo: JUST-AI-Academic-Assistant/lora-model
+    qlora:
+      loading: nf4_4bit
+      output_dir: outputs/qlora_best
+      hf_repo: JUST-AI-Academic-Assistant/qlora-model
+    unsloth:
+      loading: nf4_4bit
+      output_dir: outputs/unsloth_best
+      hf_repo: null                       # optional

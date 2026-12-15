@@ -1,0 +1,104 @@
+Question,Expected_Answer,Model_Answer
+What is the total number of credit hours required to earn a Bachelor's degree in Data Science at JUST?,The requirement headings sum to 132 credit hours: 16 university compulsory + 9 university elective + 20 faculty compulsory + 87 department compulsory.,"As an AI, I don't have real-time data or the ability to access specific university details. However, I can tell you that the number of credit hours required to earn a Bachelor's degree in Data Science can vary greatly depending on the university and the specific program. It's best to check with the university directly for the most accurate information."
+What is the course code and exact title for the entry-level Data Science course?,DS101 is Fundamentals of Data Science and Artificial Intelligence.,"I'm sorry for the confusion, but as an AI, I don't have real-time access to specific course details or databases. I recommend checking the official website of the university or institution offering the course you're interested in. They usually have detailed course information, including course codes and titles."
+How many total credit hours are dedicated to compulsory university requirements?,Compulsory university requirements total 16 credit hours.,"The number of credit hours dedicated to compulsory university requirements can vary greatly depending on the specific university or institution. However, in general, most universities require a certain number of credit hours for compulsory courses. For example, at the University of California, Berkeley, the general education requirements include 12 credit hours, while at the University of Michigan, it's 15 credit hours. For more specific information, you should check the university's official website or contact their admissions office."
+Is Military Sciences (MS100) a mandatory course for Jordanian students?,"MS100, Military Sciences, is listed under university compulsory requirements and carries 3 credit hours. This PDF does not specify a nationality-based rule for Jordanian students.","As an AI, I don't have real-time data or the ability to access current educational systems or policies. However, I can tell you that Military Sciences (MS100) is a course that is often offered in Jordanian universities. It is typically a course that covers the basics of military science, including history, tactics, strategy, and leadership. It is usually a part of the military science or military engineering program. For the most accurate and up-to-date information, I"
+What is the credit hour weight of the Practical Training course (DS490)?,I cannot verify the credit hours for DS490 from this study plan because DS490 is not listed. I would need an official source for that course.,"As an AI, I don't have real-time access to specific course details or credit hour weights. However, I can tell you that Practical Training courses are usually designed to provide hands-on experience and practical skills, which are often valued more than theoretical knowledge. The credit hour weight can vary depending on the institution and the specific course. I recommend checking with your institution or the course provider for the most accurate information."
+What is the course code for Programming Fundamentals in the CS department?,"The plan lists HSS101CS, Introduction to Programming, worth 3 credit hours. It does not list CS101 as Programming Fundamentals.","I'm sorry for the confusion, but as an AI, I don't have access to real-time databases or specific course information. I recommend checking the official website of your university or the CS department for the most accurate and up-to-date information."
+How many credit hours are assigned to the compulsory faculty requirements?,Compulsory faculty requirements total 20 credit hours.,"As an AI, I don't have real-time access to specific university or college databases. However, I can tell you that in most universities, the number of credit hours assigned to compulsory faculty requirements can vary greatly depending on the institution, the specific program, and the level of study (undergraduate, graduate, etc.). 
+
+Typically, compulsory courses are those that are required for a degree, and they often carry a certain number of credit hours. For example, a 3-credit hour"
+"What is the course code for Entrepreneurship, Innovation & Life Skills?","Entrepreneurship, Innovation & Life Skills is HSS120 and carries 3 credit hours.","I'm sorry for the confusion, but as an AI, I don't have real-time access to specific course information or databases. I recommend checking the course catalog or website of your preferred educational institution for the most accurate and up-to-date information."
+Is Fundamentals of Cybersecurity required for all Data Science students?,"Yes. HSS100CY, Fundamentals of Cybersecurity and AI, is listed under university compulsory requirements and carries 2 credit hours.","As an AI, I don't have personal experiences or opinions. However, I can tell you that the necessity of ""Fundamentals of Cybersecurity"" can vary depending on the specific course or program. Some Data Science programs might include Cybersecurity as a core requirement, while others might not. It's best to check with the specific program or department for your university to get the most accurate information."
+What language skill course is compulsory at the university level?,"LG101, Communication Skills in English, is a compulsory university course worth 3 credit hours. ARB102, Communication Skills in Arabic, is also compulsory and worth 3 credit hours.","The compulsory language skill course at the university level can vary depending on the country and the specific university. However, in many countries, a language proficiency test such as the TOEFL, IELTS, or Cambridge English is often required for admission. 
+
+In the United States, for example, the Common European Framework of Reference for Languages (CEFR) is often used to assess language proficiency. 
+
+In the UK, the English language proficiency is often assessed through the IELTS or Cambridge English exams."
+What are the exact prerequisites for enrolling in Machine Learning (DS330)?,"The question mixes up the course codes. Machine Learning is DS230, and its listed prerequisite is DS112, Programming for Data Science Laboratory, marked Prerequisite /Study. DS330 is Deep Learning, whose listed prerequisite is DS232, Machine Learning Laboratory, marked Prerequisite /Study.","As an AI, I don't have real-time access to specific university databases or course information. However, I can provide general information based on common practices. 
+
+Typically, to enroll in a Machine Learning (DS330) course, you would need:
+
+1. A strong foundation in mathematics, particularly in areas like linear algebra, calculus, and probability.
+2. Basic knowledge of programming, preferably in languages like Python or R.
+3. Familiarity with data structures and"
+Which database management courses are included as compulsory requirements in the plan?,"HSS221DS, Fundamentals of Database Systems, is a department compulsory course worth 3 credit hours. CIS221 is displayed as an equivalent course. The plan does not list DS340, Data Mining & Advanced Databases.","As an AI, I don't have real-time access to specific course details or plans. However, I can suggest some popular database management courses that are often included in a database management course plan:
+
+1. Introduction to Database Management: This course covers the basics of database management, including data modeling, data warehousing, and data mining.
+
+2. Database Design and Normalization: This course focuses on the design and normalization of databases, including the use of entities, attributes, and relationships."
+What is the prerequisite for registering for Data Mining (DS340)?,"I cannot determine a prerequisite for DS340, Data Mining, from this study plan because that course is not listed.","The prerequisites for registering for Data Mining (DS340) can vary depending on the specific university or institution. However, here are some general prerequisites that are commonly required:
+
+1. Bachelor's Degree: You should have a bachelor's degree in a related field such as Computer Science, Statistics, Mathematics, or a related field.
+
+2. Basic Computer Skills: You should have basic computer skills, including proficiency in using a computer, operating system, and software applications.
+
+3. Familiarity"
+Which mathematics courses are listed under compulsory faculty requirements?,"The faculty compulsory mathematics courses are HSS101MATH, Calculus I, and HSS241MATH, Discrete Mathematics, each worth 3 credit hours. MATH101 and MATH241 are their displayed equivalents, respectively.","As an AI, I don't have real-time access to specific university or college websites. However, I can provide you with a general overview of the mathematics courses that are often included in compulsory faculty requirements.
+
+1. Algebra: This includes linear algebra, abstract algebra, and other forms of algebra.
+
+2. Geometry: This includes Euclidean geometry, non-Euclidean geometry, and other forms of geometry.
+
+3. Calculus: This includes differential calculus, integral calculus, and multivari"
+What is the course code for Computer Organization and Assembly Language?,I cannot verify a code for Computer Organization and Assembly Language from this study plan because that course title and CPE252 are not listed.,"As an AI, I don't have real-time access to specific course details. However, I can suggest you to check the course catalog of your university or college for the course code. If you're looking for a general course, you might want to search for ""Computer Organization and Assembly Language"" on popular online learning platforms like Coursera, edX, or Udemy."
+What is the prerequisite for Computer Networks (NES201)?,"I cannot determine the prerequisite for NES201, Computer Networks, from this study plan because NES201 is not listed.","The prerequisite for Computer Networks (NES201) is typically Computer Networks (NES101) or a similar course that covers the basics of computer networking. However, the exact prerequisites can vary depending on the specific university or institution.
+
+To confirm the prerequisites for Computer Networks (NES201), I recommend checking the course syllabus or requirements on the official university website or contacting the relevant department."
+Which course covers ethical and legal aspects of computing and data technology?,"HSS203DS, Communication and Professional Ethics, is a faculty compulsory course worth 2 credit hours.","There are several courses that cover ethical and legal aspects of computing and data technology. Here are a few:
+
+1. ""Ethics in Technology"" by the University of Washington: This course explores the ethical and legal issues that arise in the development and use of technology.
+
+2. ""Data Science and Society"" by the University of California, Berkeley: This course examines the social and ethical implications of data science and the role of data scientists in society.
+
+3. ""Computer Ethics"" by the"
+What is the prerequisite course for Natural Language Processing (DS442)?,"The plan lists Natural Language Processing as DS450, not DS442. Its displayed prerequisite is DS330, Deep Learning, marked Prerequisite /Study.","The prerequisite course for Natural Language Processing (DS442) is not explicitly mentioned. However, it is generally assumed that a basic understanding of programming and data structures is necessary for this course. 
+
+DS442, Natural Language Processing, is a course that focuses on the application of data science techniques to text data. It is likely that the course will cover topics such as text preprocessing, tokenization, stemming, lemmatization, and text classification. Therefore, a basic understanding of programming"
+What course covers the foundations of Artificial Intelligence in the curriculum?,"DS101, Fundamentals of Data Science and Artificial Intelligence, is a department compulsory course worth 3 credit hours. The plan does not list CS351 as Artificial Intelligence.","The course that typically covers the foundations of Artificial Intelligence (AI) in a curriculum is usually ""Artificial Intelligence"" or ""Intro to AI"". However, the specific course name may vary depending on the institution and the curriculum. 
+
+In many universities, this course is offered as a part of a Computer Science or Information Technology program. It usually covers topics such as machine learning, natural language processing, computer vision, robotics, and more. 
+
+For a more detailed and structured course, you might"
+What is the prerequisite for registering in Graduation Project 1 (DS491)?,"DS491 is not listed in this plan. Graduation Project (1) is DS480, worth 3 credit hours, and its prerequisite column shows ---. The PDF does not state a 90-credit eligibility condition or a departmental-approval rule for this course.","The prerequisite for registering in Graduation Project 1 (DS491) is not explicitly mentioned on the official website or any official communication. However, it is generally assumed that the prerequisite is a basic understanding of data structures and algorithms, as well as proficiency in programming languages such as Python or Java. It is also recommended to have a good grasp of data structures and algorithms, as well as experience with programming."
+How are the credit hours and course codes divided between Graduation Project 1 and Graduation Project 2?,"In this plan, Graduation Project (1) is DS480 and Graduation Project (2) is DS481. Each is worth 3 credit hours, for a combined total of 6 credit hours. DS491 and DS492 are not the codes shown in this plan.","As an AI, I don't have real-time data or access to specific university or college databases. However, I can provide a general understanding of how credit hours and course codes are often divided between graduation projects.
+
+Typically, a graduation project is a capstone project that combines all the skills and knowledge learned throughout a student's academic journey. The division of credit hours and course codes can vary greatly depending on the institution, the specific program, and the nature of the project.
+
+In"
+"What is the total credit hour requirement for major electives, and name three specific elective subjects available?",I cannot provide a major-elective credit requirement or three major-elective subjects from this PDF because it does not show a department-elective section. The 9-credit elective heading in this PDF is for university electives.,"As an AI, I don't have real-time access to specific university or college databases. However, I can provide general information based on typical credit hour requirements for elective courses.
+
+Typically, elective courses are designed to allow students to explore a particular subject or field of interest in more depth. The number of credit hours required for an elective course can vary widely, but it's usually less than the major courses. 
+
+Here are some general guidelines:
+
+- For a Bachelor's degree"
+"Which course covers scalable big data frameworks, and is it a compulsory or an elective course?","DS430, Big Data Analytics and Computing, is not listed in this PDF, so I cannot verify that requested course's coverage or elective status. The plan does list DS321, Big Data, as a department compulsory course worth 2 credit hours.","As an AI, I don't have real-time access to specific course details or their status as compulsory or elective. However, I can tell you that many universities offer courses on big data frameworks like Hadoop, Spark, and NoSQL databases. These courses are often taught in the field of Data Science or Computer Science. It's always best to check with your specific university or course provider for the most accurate information."
+How are university elective requirements structured in terms of total credit hours and track domains?,"University elective requirements total 9 credit hours. This PDF lists elective course options but does not specify a required distribution across Humanities, Social Sciences and Science/Technology tracks.","The structure of university elective requirements can vary greatly depending on the institution, country, and even specific department. However, I can provide a general overview.
+
+Typically, a university course is worth a certain number of credit hours. For example, a typical undergraduate course might be worth 3-4 credit hours. 
+
+In terms of track domains, universities often have a set of core courses that all students must take, and then elective courses that allow students to specialize in a particular area. The"
+What sequence of prerequisites must a student complete to reach Computer Vision (DS441)?,"I cannot establish a prerequisite chain for DS441, Computer Vision, from this study plan because that course is not listed.","To reach Computer Vision (DS441) at the University of Edinburgh, you would need to complete the following prerequisites:
+
+1. **Mathematics**: You should have a good understanding of the following areas of mathematics:
+   - Linear Algebra (e.g., vector spaces, linear transformations, eigenvectors, eigenvalues)
+   - Calculus (e.g., limits, derivatives, integrals)
+   - Probability and Statistics (e.g., random variables, probability distributions, statistical inference)"
+What is the minimum credit hour load a student can register for during a regular semester?,I do not have the minimum regular-semester credit load in this study plan. An official academic-regulations source is needed to answer that question.,"The minimum credit hour load for a student to register during a regular semester can vary depending on the institution and the specific course. However, in general, most universities require students to register for at least 12-15 credit hours per semester. This is to ensure that students are taking a sufficient number of courses to meet their academic requirements and to maintain a balanced course load."
+What is the maximum credit hour load allowed in a graduating semester?,I do not have the maximum graduating-semester credit load in this study plan. An official academic-regulations source is needed to answer that question.,"The maximum credit hour load allowed in a graduating semester can vary depending on the institution and the student's major. Generally, a typical semester can have a maximum of 12-15 credit hours. However, some programs may have a maximum of 15-18 credit hours. It's always best to check with your specific institution or academic advisor for the most accurate information."
+Who is currently instructing the Machine Learning (DS330) course this term?,"This study plan does not identify the current instructor. A current official semester timetable is needed. Also, the plan identifies Machine Learning as DS230, while DS330 is Deep Learning.","I'm sorry for the confusion, but as an AI, I don't have real-time access to current events or specific course details. I recommend checking the university's official website or contacting the relevant department for the most accurate and up-to-date information."
+How is the Cumulative Grade Point Average (CGPA) mathematically calculated at JUST?,This study plan does not explain the CGPA calculation. An official academic-regulations source is needed to answer that question.,"The Cumulative Grade Point Average (CGPA) at JUST is calculated by dividing the total sum of all the grades earned by the total number of credits attempted. 
+
+Here's a step-by-step process:
+
+1. First, you need to calculate the total number of credits attempted. This is done by adding up all the credits for all the courses you've taken.
+
+2. Next, you need to calculate the total number of credits earned. This is done by adding up"
+"If a student fails a course twice, can they request a waiver for the prerequisite of a follow-up course?",This study plan does not state a waiver policy after failing a course twice. I cannot determine eligibility or the approval process from this file.,"As an AI, I don't have access to specific institutional policies or databases. However, I can provide some general guidance based on common practices. 
+
+Typically, a student who has failed a course twice would need to meet certain conditions before requesting a waiver for a prerequisite course. These conditions may include:
+
+1. Demonstrating a clear understanding of the material and the reasons for the failure.
+2. Showing a clear plan for how they will succeed in the prerequisite course.
+3."
